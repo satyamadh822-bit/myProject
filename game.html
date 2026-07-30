@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Timer</title>
+    <title>GameZone</title>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Bitcount+Single:wght@100..900&display=swap" rel="stylesheet">
@@ -13,7 +13,9 @@
             font-family: 'Google Sans', sans-serif;
             background-color: #E3E6EA;
             margin: 0;
+             min-height: 100vh;
         }
+
           .logo {
   font-size: 30px;
   font-weight: 500;
@@ -138,6 +140,98 @@
         grid-template-columns: 1fr !important;
     }
 }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .games-container {
+            display: flex;
+            gap: 20px;
+            padding: 15px;
+            border-radius: 15px;
+            align: center;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .game-card {
+            background-color: white;
+            padding: 40px 30px;
+            border-radius: 10px;
+            text-align: center;
+            width: 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .elevated {
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transform: translateY(-10px);
+        }
+
+        .game-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .light-green {
+            background-color: #dbe4dc;
+        }
+
+        .game-icon img {
+            width: 40px;
+            height: 40px;
+        }
+        h2 {
+            font-size: 24px;
+            color: #1a202c;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #4a5568;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        .game-button {
+            padding: 15px 30px;
+            border-radius: 8px;
+            border: none;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: auto;
+        }
+
+        .dark-green {
+            background-color: #567363;
+            color: white;
+        }
+
+        .game-card:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .game-card.elevated:hover {
+            transform: translateY(-15px);
+        }
+
+        .game-button:hover {
+            background-color: #3a4f44;
+        }
 
 </style>
 </head>
@@ -157,5 +251,31 @@
 <nav class="gamebar">
         <div class="logo">GAME-ZONE</div>
     </nav>
+
+
+    <div class="games-container">
+
+        <!-- Game Card 1: Snake Game -->
+        <div class="game-card">
+            <h2>Snake Game</h2>
+            <p>Classic retro fun. Collect the apples and grow longer without hitting walls.</p>
+            <button class="game-button dark-green">Play Now</button>
+        </div>
+
+        <!-- Game Card 2: Tower of Hanoi -->
+        <div class="game-card elevated">
+            <h2>Tower of Hanoi</h2>
+            <p>A puzzle that tests your logic. Move all disks to the final tower.</p>
+            <button class="game-button dark-green">Solve Puzzle</button>
+        </div>
+
+        <!-- Game Card 3: Tic Tac Toe -->
+        <div class="game-card">
+            <h2>Tic Tac Toe</h2>
+            <p>Challenge a friend or the AI in this timeless game of strategy.</p>
+            <button class="game-button dark-green">Challenge AI</button>
+        </div>
+
+    </div>
 
 </body>
