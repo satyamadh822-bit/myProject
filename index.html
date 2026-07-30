@@ -41,20 +41,18 @@
         }
         
         .welcontainer {
-  background-color: #567363; /* Dark green background */
-  color: white;
-  padding: 32px;
-  border-radius: 15px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 10px;
-  margin: auto;
-  max-width: 1190px;
-  margin-top: 20px;
-  margin-left: 17px;       
-  margin-right: auto;
-  width: 100%;
+    background-color: #567363;
+    color: white;
+    padding: 32px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 90%;           
+    max-width: 1200px;    
+    margin: 20px auto; 
+    box-sizing: border-box;
 }
 
 .welmsg {
@@ -205,6 +203,53 @@
         margin-top: auto;
         }
 
+        /* --- RESPONSIVE FIXES FOR ALL SCREEN SIZES --- */
+@media (max-width: 1024px) {
+    .main-wrapper {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr !important;
+        margin-right: 0 !important;
+        margin-left: 0 !important;
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        margin-left: 17px !important;
+        margin-right: 17px !important;
+        max-width: auto;
+    }
+
+    .welcontainer {
+        max-width: 90% !important;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 650px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr !important;
+        margin-left: 15px !important;
+        margin-right: 15px !important;
+    }
+
+    .welmsg {
+        font-size: 32px !important;
+    }
+    
+    .logo {
+        font-size: 36px !important;
+    }
+}
+
 .nav-links {
   display: flex;    
   align-items: center;   
@@ -231,14 +276,14 @@
          
         }
 
-        .nav-links a.active {
+        /* .nav-links a.active {
         border: 2px solid white;
-        }
+        } */
 
         .nav-links a:hover, .nav-links {
         background-color: #567363;
         border-radius: 12px;
-        padding: 11px 16px;
+        padding: 9px 11px;
         margin-bottom: 2px;
         margin-top: 2px;
         }
@@ -308,6 +353,13 @@
         align-items: center;
         text-align: center;
     }
+    .welmsg {
+        font-size: 36px;
+    }
+    .weltag {
+        font-size: 16px;
+    }
+
 
     .dashboard-grid {
         grid-template-columns: 1fr !important;
@@ -328,17 +380,6 @@
             padding: 0 15px;
         }
 
-        .welmsg {
-            font-size: clamp(28px, 5vw, 42px); /* Automatically scales font size based on screen width */
-            color: #1a202c;
-            margin-bottom: 10px;
-        }
-
-        .weltag {
-            font-size: clamp(14px, 2.5vw, 18px); /* Scales smoothly on mobile and desktop */
-            color: #4a5568;
-            line-height: 1.5;
-        }
 }
 
 @media (max-width: 500px) {
@@ -383,7 +424,7 @@ f
   
   <div class="nav-links">
     <li><a href="index.html" class="active">HOME</a></li>
-    <li><a href="#commits">COMMITS</a></li>
+    <li><a href="commits.html">COMMITS</a></li>
   </div>
 </div>
 
